@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CSS en Acción</title>
+
+<style>
+/* animación general de aparición */
+body {
+    animation: aparecerPagina 2s ease-in;
+}
+
+@keyframes aparecerPagina {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Ejemplo 1: párrafos con animación */
+p {
+    color: blue;
+    animation: deslizar 2s ease;
+}
+
+@keyframes deslizar {
+    from { transform: translateX(-50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* caja con animación */
+.caja-fondo {
+    background-color: yellow;
+    padding: 10px;
+    animation: crecer 2s ease;
+}
+
+@keyframes crecer {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* títulos con leve animación */
+h1, h2 {
+    animation: aparecerTexto 3s infinite;
+}
+
+@keyframes aparecerTexto {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+</style>
+
+</head>
+<body>
+
+<h1>¿Qué es CSS?</h1>
+
+<p>CSS es el lenguaje que define la apariencia de un documento HTML. Separa el contenido de la estructura visual.</p>
+
+<hr>
+
+<div class="caja-fondo">
+    <h2>Ejemplo 1: Texto en azul</h2>
+    <p>Este párrafo aparece en azul gracias a la regla CSS.</p>
+    <ul>
+        <li><strong>p</strong>: El selector busca todas las etiquetas de párrafo.</li>
+        <li><strong>color</strong>: La propiedad que afecta al tono del texto.</li>
+        <li><strong>blue</strong>: El valor que define el color azul.</li>
+    </ul>
+</div>
+
+<hr>
+
+<h2>Ejemplo 2: Fondo resaltado</h2>
+
+<p>La caja de arriba tiene un fondo amarillo.</p>
+
+<ul>
+    <li><strong>.caja-fondo</strong>: Un selector de clase para aplicar estilo a un grupo específico.</li>
+    <li><strong>background-color</strong>: La propiedad que pinta el fondo del elemento.</li>
+        <li><strong>yellow</strong>: El valor que indica el color amarillo.</li>
+</ul>
+
+</body>
+</html>
